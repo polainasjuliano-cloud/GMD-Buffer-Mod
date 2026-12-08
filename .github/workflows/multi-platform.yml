@@ -22,13 +22,6 @@ jobs:
         with:
           combine: true
           target: Win64
-          # The bindings repo's main branch is mid-update for a newer GD
-          # version and does not build against stable SDK 5.11.2. Pin it to
-          # the last commit before the 5.11.2 release, and build the matching
-          # Codegen from source. Remove both lines once Geode publishes the
-          # next stable release.
-          bindings-ref: 1605f500d053f8de122bf5c7dc6d17c24866e02e
-          configure-args: -DSKIP_BUILDING_CODEGEN=OFF
 
   package:
     name: Package build
